@@ -4,10 +4,12 @@ using UnityEngine.InputSystem;
 
 public class CharMoveScript : MonoBehaviour
 {
+    public InputActionScript actionScript;
     public float movementLength;
     public Rigidbody2D rb;
     private Vector2 _moveDirection;
     public InputActionReference move;
+    public InputActionReference openInv;
     public bool rotate = false;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -46,16 +48,20 @@ public class CharMoveScript : MonoBehaviour
 
     private void MoveApply()
     {
-        if (_moveDirection.x > 0 && !rotate)
+        if (!actionScript.GetOpen())
         {
-            transform.Rotate(new Vector3(x: 0, y: 180, z: 0));
-            rotate = true;
+            if (_moveDirection.x > 0 && !rotate)
+            {
+                transform.Rotate(new Vector3(x: 0, y: 180, z: 0));
+                rotate = true;
+            }
+            if (_moveDirection.x < 0 && rotate)
+            {
+                transform.Rotate(new Vector3(x: 0, y: 180, z: 0));
+                rotate = false;
+            }
+            
+            rb.linearVelocity = new Vector2(x: _moveDirection.x * movementLength, y: _moveDirection.y * movementLength);
         }
-        if (_moveDirection.x < 0 && rotate)
-        {
-            transform.Rotate(new Vector3(x: 0, y: 180, z: 0));
-            rotate = false;
-        }
-        rb.linearVelocity = new Vector2(x: _moveDirection.x * movementLength, y: _moveDirection.y * movementLength);
     }
 }

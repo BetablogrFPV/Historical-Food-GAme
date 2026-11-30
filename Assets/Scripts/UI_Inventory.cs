@@ -75,7 +75,7 @@ public class UI_Inventory : MonoBehaviour
     {
         if (inv != null)
         {
-            for (int i = 0; i < inventory.GetSize(); i++)
+            for (int i = 0; i < inventory.GetArray().Length; i++)
             {
                 if (inv[i] != null)
                 {
@@ -83,6 +83,8 @@ public class UI_Inventory : MonoBehaviour
                     var tempColor = slots[i].color;
                     tempColor.a = 1f;
                     slots[i].color = tempColor;
+
+                    Debug.Log("Slot " + i + ": " + inv[i]);
                 }
                 if (inv[i] == null)
                 {
@@ -93,5 +95,10 @@ public class UI_Inventory : MonoBehaviour
                 }
             }
         }
+    }
+
+    public UnityEngine.UI.Image[] GetSlots()
+    {
+        return slots;
     }
 }
