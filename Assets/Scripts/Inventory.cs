@@ -25,10 +25,12 @@ public class Inventory
             if (itemArray[i] == null)
             {
                 itemArray[i] = item;
+                return;
             }
             if (itemArray[i] != null && itemArray[i].itemType == item.itemType)
             {
                 itemArray[i].amount++;
+                return;
             }
         }
     }

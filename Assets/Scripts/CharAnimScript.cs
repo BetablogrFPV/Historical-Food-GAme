@@ -10,6 +10,7 @@ using UnityEngine.InputSystem;
 public class CharAnimScript : MonoBehaviour
 {
     public InputActionReference move;
+    public InputActionScript actionScript;
     private Animator _animator;
     public float counter = 0;
     public float fCounter;
@@ -80,7 +81,7 @@ public class CharAnimScript : MonoBehaviour
                     }
                 }
             }
-            if (move.action.ReadValue<Vector2>() != new Vector2(0,0))
+            if (move.action.ReadValue<Vector2>() != new Vector2(0,0) && !actionScript.GetOpen())
             {
                 Debug.Log("Stopped!");
                 _animator.Play("walk");
@@ -119,7 +120,7 @@ public class CharAnimScript : MonoBehaviour
                     }
                 }
             }
-            if (Gamepad.current.dpad.ReadValue() != new Vector2(x: 0, y: 0) || Gamepad.current.leftStick.ReadValue() != new Vector2(x:0, y:0))
+            if ((Gamepad.current.dpad.ReadValue() != new Vector2(x: 0, y: 0) || Gamepad.current.leftStick.ReadValue() != new Vector2(x:0, y:0)) && !actionScript.GetOpen())
             {
                 Debug.Log("Stopped!");
                 _animator.Play("walk");

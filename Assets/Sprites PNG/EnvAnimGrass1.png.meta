@@ -1,5 +1,9 @@
 fileFormatVersion: 2
+<<<<<<< HEAD
 guid: 2ca661e51f5f198bc9564df761ef7a7a
+=======
+guid: f1bb4e124b00aa14bb42eb58ca0e94b4
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
 TextureImporter:
   internalIDToNameTable:
   - first:
@@ -52,7 +56,11 @@ TextureImporter:
   maxTextureSize: 2048
   textureSettings:
     serializedVersion: 2
+<<<<<<< HEAD
     filterMode: 0
+=======
+    filterMode: 1
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
     aniso: 1
     mipBias: 0
     wrapU: 1
@@ -66,7 +74,11 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
+<<<<<<< HEAD
   spritePixelsToUnits: 16
+=======
+  spritePixelsToUnits: 100
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -120,12 +132,21 @@ TextureImporter:
       name: EnvAnimGrass1_0
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 0
         y: 0
         width: 16
         height: 16
       alignment: 1
       pivot: {x: 0, y: 1}
+=======
+        x: 1
+        y: 0
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -142,12 +163,21 @@ TextureImporter:
       name: EnvAnimGrass1_1
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 16
         y: 0
         width: 16
         height: 16
       alignment: 1
       pivot: {x: 0, y: 1}
+=======
+        x: 13
+        y: 0
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -164,12 +194,21 @@ TextureImporter:
       name: EnvAnimGrass1_2
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 32
         y: 0
         width: 16
         height: 16
       alignment: 1
       pivot: {x: 0, y: 1}
+=======
+        x: 33
+        y: 0
+        width: 12
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -186,12 +225,21 @@ TextureImporter:
       name: EnvAnimGrass1_3
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 48
         y: 0
         width: 16
         height: 16
       alignment: 1
       pivot: {x: 0, y: 1}
+=======
+        x: 45
+        y: 0
+        width: 20
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -208,12 +256,21 @@ TextureImporter:
       name: EnvAnimGrass1_4
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 64
         y: 0
         width: 16
         height: 16
       alignment: 1
       pivot: {x: 0, y: 1}
+=======
+        x: 67
+        y: 0
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -230,12 +287,21 @@ TextureImporter:
       name: EnvAnimGrass1_5
       rect:
         serializedVersion: 2
+<<<<<<< HEAD
         x: 80
         y: 0
         width: 16
         height: 16
       alignment: 1
       pivot: {x: 0, y: 1}
+=======
+        x: 77
+        y: 0
+        width: 19
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
@@ -252,7 +318,11 @@ TextureImporter:
     customData: 
     physicsShape: []
     bones: []
+<<<<<<< HEAD
     spriteID: a8a429ceb0dfc9c378fb23fcf329cb3f
+=======
+    spriteID: 
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
     internalID: 0
     vertices: []
     indices: 
@@ -260,9 +330,13 @@ TextureImporter:
     weights: []
     secondaryTextures: []
     spriteCustomMetadata:
+<<<<<<< HEAD
       entries:
       - key: SpriteEditor.SliceSettings
         value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":16.0,"y":16.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.0,"y":1.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":1,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+=======
+      entries: []
+>>>>>>> 33bfdef14d57a6f9fdf4f89e6a8fd63ef47448d1
     nameFileIdTable:
       EnvAnimGrass1_0: -4599522134050296640
       EnvAnimGrass1_1: 6567442745930402750
