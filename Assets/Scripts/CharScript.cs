@@ -23,7 +23,7 @@ public class CharScript : MonoBehaviour
         inventory = new Inventory();
         ui_Inventory.SetInventory(inventory);
         Debug.Log("Inv instantiated!");
-        inventory.AddItem(new Item { itemType = Item.ItemType.wheat, amount = 1, stackable = true });
+        inventory.AddItem(new Item { itemType = Item.ItemType.wheat_seeds, amount = 1, stackable = true });
         Debug.Log("Item added!");
     }
 }

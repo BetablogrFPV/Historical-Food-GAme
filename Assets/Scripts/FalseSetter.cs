@@ -18,4 +18,9 @@ public class FalseSetter : MonoBehaviour
     {
         this.gameObject.SetActive(false);
     }
+
+    void setFalse()
+    {
+        this.gameObject.SetActive(false);
+    }
 }
