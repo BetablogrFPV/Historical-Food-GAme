@@ -67,7 +67,7 @@
         "*.sln": "*.csproj",
         "*.slnx": "*.csproj"
     },
-    "dotnet.defaultSolution": "Projektarbeit.slnx",
+    "dotnet.defaultSolution": "Historical Food GAme.slnx",
     "csharp-dev-tools.solutionViewer.selectedWorkspaceSolutions": [
         "Historical-Food-GAme.slnx",
         "Projektarbeit.slnx"

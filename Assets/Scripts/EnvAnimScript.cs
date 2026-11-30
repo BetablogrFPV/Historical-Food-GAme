@@ -2,7 +2,7 @@ using UnityEngine;
 
 public class EnvAnimScript : MonoBehaviour
 {   
-    _animator = GetComponent<Animator>();
+    //_animator = GetComponent<Animator>();
     public int timer;
     public string EnvIdle = EnvIdle1;
 
