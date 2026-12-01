@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 5756597424319367384}
   - component: {fileID: 336038411408216114}
   - component: {fileID: 5600617975677493191}
+  - component: {fileID: -2696200870008234041}
   m_Layer: 0
   m_Name: EnvAnimGrass1_0
   m_TagString: Untagged
@@ -115,3 +116,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-2696200870008234041
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8696008937285197237}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: cfe8e8efb38c45dbc8c760a865109c85, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::EnvAnimScript
+  counter: 0
+  fCounter: 0
+  animCount: 0
+  rndmNmbr: 0
+  playing: 0

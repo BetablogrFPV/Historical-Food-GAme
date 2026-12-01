@@ -3,13 +3,19 @@ using UnityEngine;
 public class EnvAnimScript : MonoBehaviour
 {   
     private Animator _animator;
+
+    public float timer = UnityEngine.Random.Range(1, 15);
+    public float playingTime = UnityEngine.Random.Range(1,3);
+
+    /*
     public float counter = 0;
     public float fCounter;
     public float animCount;
     public float rndmNmbr;
+    */
+
     public bool playing = false;
  
-
      // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
@@ -19,20 +25,39 @@ public class EnvAnimScript : MonoBehaviour
     void Awake() 
     {
         _animator = GetComponent<Animator>();
-        rndmNmbr = UnityEngine.Random.Range(6, 15);
-        animCount = UnityEngine.Random.Range(1, 3);
     }
 
     // Update is called once per frame
     void Update()
-    {  
-        /* 
-        Debug.Log("updated");
-        if(timer<0 && !playing){
+    {
+        if(timer < 0)
+        {
+            if(playingTime < 0 && playing)
+            {
+                playing = false;
+                _animator.Play("Base");
+                playingTime = UnityEngine.Random.Range(1,3);
+                timer = UnityEngine.Random.Range(1, 15);
+            }
+            if(!playing)
+            {
+                _animator.Play("EnvAnimGrass1");
+            }
+            playingTime -= Time.deltaTime;
+            playing = true;
+        }
+        _animator.Play("Base");
+        timer -= Time.deltaTime;
+    }
+}
+
+/*
+        - - - 
+        if(counter<0 && !playing){
             _animator.Play("EnvAnimGrass1");
-            
+            playing = true;
         } 
-        timer -= 0.1
+        counter -= 1;
 
         if(playing)
         {
@@ -44,16 +69,18 @@ public class EnvAnimScript : MonoBehaviour
             if (fCounter >= animCount)
             {
                 _animator.Play("Base");
-                timer = UnityEngine.Random.Range(0, 1);
+                counter = UnityEngine.Random.Range(0, 1);
                 animCount = UnityEngine.Random.Range(1,3);
                 counter = 0;
                 fCounter = 0;
                 playing = false;
             }
         }
-        */
-    
-
+        
+    }
+}
+*/
+/*
         if (counter < rndmNmbr && !playing)
         {
             _animator.Play("Base");
@@ -82,7 +109,7 @@ public class EnvAnimScript : MonoBehaviour
         }
 
     }
-}
+}*/
 
 /*
 
