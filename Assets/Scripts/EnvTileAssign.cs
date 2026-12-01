@@ -1,5 +1,5 @@
 using UnityEngine;
-
+/*
 public class EnvAnimScript() : MonoBehaviour
 {   
     public int[][] map = new int[3][3];
@@ -23,7 +23,7 @@ public class EnvAnimScript() : MonoBehaviour
      // Start is called once before the first execution of Update after the MonoBehaviour is created
     void Start()
     {
-        if(getNorth() == 1)
+        //if(getNorth() == 1)
         //Continue if Statements for each combination
 
 
@@ -59,4 +59,6 @@ public class EnvAnimScript() : MonoBehaviour
 
         return current != null && West == current ? 1 : 0;
     }
+}
 
+*/
