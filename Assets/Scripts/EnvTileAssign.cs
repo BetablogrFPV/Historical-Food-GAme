@@ -6,13 +6,13 @@ public class EnvAnimScript() : MonoBehaviour
     public string[][] tiles = new string[5][5];
     
 
-    void awake()
+    void Awake()
     {
         //add tile images to tiles array 
         int m = 0;
-        for(int i=0; i++)
+        for(int i=0;i<5; i++)
         {
-            for(int n=0; n++)
+            for(int n=0;n<5; n++)
             {
                 m += 1;
                 tiles[i][n] = "EnvTile_"+m;
